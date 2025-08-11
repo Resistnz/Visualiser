@@ -58,7 +58,7 @@ class Renderer():
         # Add this to our list of shaders
         shaderObj = Renderer.Shader(name="bg", program=program, vao=vao)
         self.shaders.append(shaderObj)
-        
+
     def update(self) -> None:
         now = time.time() - self.startTime
         self.ctx.clear(0.0, 0.0, 0.0)
@@ -69,6 +69,3 @@ class Renderer():
 
         glfw.swap_buffers(self.window)
         glfw.poll_events()
-
-renderer = Renderer()
-renderer.Start()
